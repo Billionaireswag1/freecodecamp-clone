@@ -1,0 +1,39 @@
+/* Welcome.css - hero / welcome area */
+/* The page container already centers horizontally; this narrows the reading column */
+
+.welcome-section {
+  margin-top: 80px;          /* gives breathing room under navbar */
+  max-width: 760px;          /* narrow reading column to match reference */
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  padding: 32px 0;
+  box-sizing: border-box;
+}
+
+.welcome-title {
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 600;
+  color: #0a0a23;
+  margin: 0 0 18px;
+  line-height: 1.15;
+}
+
+.welcome-quote-block {
+  max-width: 680px;
+  margin: 0 auto;
+  font-style: italic;
+  color: #2d3b55;
+}
+
+.welcome-quote {
+  font-size: 1.15rem;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.welcome-author {
+  font-size: 1rem;
+  color: #4a5568;
+  margin: 6px 0 0;
+}
