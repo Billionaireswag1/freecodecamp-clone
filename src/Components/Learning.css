@@ -1,0 +1,108 @@
+/* ===============================================
+   LEARNING SECTION — exact FreeCodeCamp clone
+================================================ */
+
+/* Page background */
+body {
+  background-color: #f5f6f7;
+}
+
+/* Main section */
+.learning {
+  background: transparent;
+  max-width: 940px;
+  margin: 0 auto 80px auto;
+  padding: 32px 24px;
+  color: #0a0a23;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Title */
+.learning-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #0a0a23;
+  margin-bottom: 18px;
+  border-bottom: 3px solid #0a0a23;
+  display: inline-block;
+  padding-bottom: 3px;
+}
+
+/* Subtitle headers */
+.learning-subtitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0a0a23;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  border-bottom: 2px solid #b3b7c1;
+  display: inline-block;
+  padding-bottom: 3px;
+}
+
+/* Card-like boxes */
+.learning-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #e7e9ee;
+  border: 2px solid #0a0a23;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.learning-box:hover {
+  background: #dfe2e8;
+  transform: translateY(-1px);
+}
+
+/* Icons */
+.learning-icon {
+  color: #0a0a23;
+  width: 22px;
+  height: 22px;
+}
+
+/* Link text */
+.learning-link {
+  text-decoration: none;
+  font-weight: 600;
+  color: #0a0a23;
+  font-size: 1rem;
+}
+
+.learning-link:hover {
+  text-decoration: underline;
+}
+
+/* Footer note */
+.learning-note {
+  text-align: center;
+  margin-top: 36px;
+  font-size: 0.95rem;
+  color: #1b1b32;
+}
+
+.learning-note a {
+  color: #004aad;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .learning {
+    padding: 24px 16px;
+  }
+
+  .learning-box {
+    flex-direction: row;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .learning-title {
+    font-size: 1.2rem;
+  }
+}
