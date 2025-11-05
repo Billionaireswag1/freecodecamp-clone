@@ -1,72 +1,65 @@
 /* ===============================
-   GLOBAL LAYOUT AND RESET
-   Clean + Conflict-Free Version
+   GLOBAL RESET
 ================================= */
-
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
-:root {
-  --navbar-height: 64px;
-  --site-max-width: 1100px;
-  --site-padding: clamp(16px, 4vw, 48px);
-  --bg-color: #f5f6f7; /* freeCodeCamp-like light gray */
-}
-
-/* Full viewport setup */
-html,
-body,
-#root {
-  height: 100%;
-  width: 100%;
-  background: var(--bg-color);
-  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
-    "Helvetica Neue", Arial, sans-serif;
+body {
+  background: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
   color: #1b1b32;
+  line-height: 1.6;
 }
 
-/* Keep layout centered below navbar */
+/* ===============================
+   PAGE LAYOUT STRUCTURE
+================================= */
+
+/* Makes the page stretch full height so footer sits at bottom */
 .app-shell {
+  display: flex;
+  flex-direction: column;
   min-height: 100vh;
-  padding-top: var(--navbar-height);
-  background: var(--bg-color);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
 }
 
-/* Controls page alignment and section spacing */
+/* Allows main content to expand and push footer down */
 .page-container {
+  flex: 1;
   width: 100%;
-  max-width: var(--site-max-width);
-  padding: 0 var(--site-padding);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 64px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
 }
 
-/* ONLY white-card sections (Welcome + Learning) */
-.welcome,
-.learning {
-  width: 100%;
-  max-width: 740px;
-  background: #fff;
-  border-radius: 12px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
-  padding: 48px 32px;
-  text-align: center;
+/* Removes any forced spacing that causes white gaps */
+.page-container:last-child {
+  padding-bottom: 0;
 }
 
-/* Links */
+/* ===============================
+   BASIC LINK STYLING
+================================= */
 a {
-  color: #0066cc;
+  color: #004aad;
   text-decoration: none;
 }
 
 a:hover {
   text-decoration: underline;
+}
+
+/* Utility if needed for future sections */
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
 }

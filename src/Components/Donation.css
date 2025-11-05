@@ -1,6 +1,6 @@
 /* ===============================
    FREECODECAMP-STYLE DONATION CARD
-   Refined & Responsive
+   Clean + Responsive
 ================================= */
 
 .donation-card {
@@ -42,13 +42,12 @@
   margin: 18px auto;
 }
 
-/* Progress fill with animation */
+/* Progress fill (static) */
 .donation-fill {
   height: 100%;
   width: 52%;
   background: linear-gradient(90deg, #06316e, #1885fc);
   border-radius: 12px;
-  animation: fillBar 1.5s ease-in-out forwards;
 }
 
 /* Description text */
@@ -81,17 +80,7 @@
   box-shadow: 0 4px 10px rgba(10, 74, 138, 0.25);
 }
 
-/* Subtle entry animation for the card */
-@keyframes fillBar {
-  from {
-    width: 0%;
-  }
-  to {
-    width: 52%;
-  }
-}
-
-/* Responsive adjustments */
+/* Responsive */
 @media (max-width: 768px) {
   .donation-card {
     padding: 40px 24px;

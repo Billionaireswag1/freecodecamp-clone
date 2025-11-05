@@ -2,7 +2,7 @@ import "./Learning.css";
 import { Code2, ListChecks, Calendar, Languages, Award } from "lucide-react";
 
 const Learning: React.FC = () => {
-  console.log("✅ Learning component rendered successfully");
+  console.log("Learning component rendered successfully");
 
   return (
     <section className="learning">

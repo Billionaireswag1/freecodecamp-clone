@@ -8,7 +8,7 @@ export default function Navbar() {
 
         {/* LEFT: Search */}
         <div className="navbar-left">
-          <div className="search-wrapper">
+           <div className="search-wrapper">
             <span role="img" aria-label="search">🔍</span>
             <input
               type="text"
